@@ -1,5 +1,3 @@
-# Integrating React and Three.js in the Project
-
 This project utilizes React and Three.js together to create an interactive 3D application. React is a library for building user interfaces, while Three.js is a library for creating 3D graphics using WebGL.
 
 ## Working Model with React and Three.js
