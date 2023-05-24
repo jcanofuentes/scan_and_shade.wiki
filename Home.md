@@ -5,6 +5,7 @@ Hi!
 * https://threejs.org/docs/#api/en
 * https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
 * https://threejs.org/docs/#api/en/materials/MeshStandardMaterial
+* https://threejs.org/editor/ - Online editor
 
 ### Integrating React+ThreeJS
 * https://github.com/scazan/ts-react-threejs-boilerplate
