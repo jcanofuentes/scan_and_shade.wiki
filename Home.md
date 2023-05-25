@@ -5,7 +5,6 @@ Hi!
 * https://threejs.org/docs/#api/en
 * https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
 * https://threejs.org/docs/#api/en/materials/MeshStandardMaterial
-* https://threejs.org/editor/ - Online editor
 
 ### Integrating React+ThreeJS
 * https://github.com/scazan/ts-react-threejs-boilerplate
@@ -17,6 +16,8 @@ Hi!
 * https://codesandbox.io/
 * https://playcode.io/
 * https://jsfiddle.net/
+* https://playground.babylonjs.com/
+* https://threejs.org/editor/ - Online editor
 
 ### 3d / Rendering
 * https://www.pbr-book.org/3ed-2018/Utilities/Mathematical_Routines#
