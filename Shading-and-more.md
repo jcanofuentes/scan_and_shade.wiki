@@ -34,6 +34,7 @@ https://www.lcg.ufrj.br/WebGL/EXAMPLES/
 https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
 https://threejs.org/examples/
 https://threejs.org/
+https://threejs.org/manual/#en/debugging-glsl
 https://discoverthreejs.com/
 https://discoverthreejs.com/tips-and-tricks/
 
